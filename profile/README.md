@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banniere-sombre.png">
-  <img src="banniere-claire.png" alt="kaniar-lab : nou fé lozisyèl zis pou lo plézir.">
+  <img src="banniere-claire.png" alt="kaniar-lab : kod an kaniar, partaz an dalon.">
 </picture>
 
-*On fait des logiciels, juste pour le plaisir.*
+*Coder en voyou, partager en copain : des logiciels faits juste pour le plaisir.*
 
 ## Bann lozisyèl
 

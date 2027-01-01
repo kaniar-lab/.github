@@ -13,6 +13,7 @@
 |---|---|---|
 | **[Véy out kouran](https://github.com/kaniar-lab/vey-out-kouran)** | Estime ce que ton PC coûte en électricité, en euros. France et La Réunion. | [Télécharger](https://github.com/kaniar-lab/vey-out-kouran/releases/latest) |
 | **[Wi-Fi Antennes](https://github.com/kaniar-lab/wifi-antennes)** | Trouve la meilleure position pour les antennes Wi-Fi de ton PC, en temps réel. | [Télécharger](https://github.com/kaniar-lab/wifi-antennes/releases/latest) |
+| **[Rod Lésans](https://github.com/kaniar-lab/rod-lesans)** | L'essence la moins chère sur ton trajet, selon ta voiture et ce qu'il te reste dans le réservoir. |  |
 
 <!-- logiciels:fin -->
 
